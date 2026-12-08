@@ -1,5 +1,7 @@
 # fullpage-shot — 整页截图 · 裁剪导出
 
+[![Secured by 1Password](https://img.shields.io/badge/Secured%20by-1Password-blue?style=flat-square&logo=1password)](https://1password.com/)
+
 **English** | [中文](#中文)
 
 A Chrome extension (Manifest V3) that takes **full-page scrolling screenshots** of any web page, lets you **freely crop** the result in a built-in editor (WeChat-style crop box), and exports it to **Word / PDF / PNG** with one click. Similar to GoFullPage, but cropping and exporting are done entirely on your machine — **no login, no payment, no server**.
